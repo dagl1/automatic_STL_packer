@@ -1,4 +1,4 @@
-
+This tool automates the process of arranging 3D models for printing by selecting, orienting, and optimally packing STL or 3MF files into one or more build plates, using MILP-based optimization to maximize space efficiency and reduce manual setup.
 
 
 ________________________________________________
